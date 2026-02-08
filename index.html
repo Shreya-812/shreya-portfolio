@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Shreya Singh | AI Engineer</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav id="nav">
+  <h3>Shreya</h3>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Connect</a>
+  </div>
+</nav>
+
+
+<!-- Hero -->
+<section class="hero">
+
+  <div class="hero-left">
+
+    <h1>
+      Hi, I’m <span class="name">Shreya</span> 👋<br>
+      <span class="grad1">AI</span> ×
+      <span class="grad2">ML</span> ×
+      <span class="grad3">Vision</span>
+    </h1>
+
+    <p class="tagline">
+      <span class="tag-grad">
+        Turning research and data
+        into real-world AI systems.
+      </span>
+    </p>
+
+  </div>
+
+  <div class="hero-right">
+    <div class="glow"></div>
+    <i class="fas fa-code"></i>
+  </div>
+
+</section>
+
+
+<!-- About -->
+<section id="about" class="about">
+
+  <h2>About Me</h2>
+
+  <p>
+    Hey 👋 I’m Shreya — someone who genuinely enjoys
+    turning confusing data and research papers
+    into systems that actually work in real life.
+  </p>
+
+  <p>
+    I’ve built AI solutions in medical imaging,
+    IoT analytics, and conversational systems.
+    I like mixing theory with practice —
+    not just “training models”, but deploying them.
+  </p>
+
+  <p>
+    Most of the time, you’ll find me debugging,
+    experimenting, or asking:
+    <i>“Okay… but will this survive real users?”</i> 😄
+  </p>
+
+</section>
+
+
+<!-- Projects -->
+<section id="projects" class="projects">
+
+  <h2>Projects & Case Studies</h2>
+
+  <div class="projects-grid">
+
+    <div class="project" onclick="openProject(1)">
+      <h3>🫁 Lung Cancer Detection</h3>
+      <p>Medical Imaging • Research</p>
+    </div>
+
+    <div class="project" onclick="openProject(2)">
+      <h3>🛣️ Pothole Monitoring</h3>
+      <p>IoT • ML • Mapping</p>
+    </div>
+
+    <div class="project" onclick="openProject(3)">
+      <h3>⚡ TensorRT Optimization</h3>
+      <p>Inference • ONNX</p>
+    </div>
+
+    <div class="project" onclick="openProject(4)">
+      <h3>🌱 Plant Disease Detection</h3>
+      <p>Krishi Easy • CV</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- Skills -->
+<section id="skills" class="skills">
+
+  <h2>Skill Board</h2>
+
+  <div class="skill-board">
+
+    <div class="skill-box">
+      <h4>AI / ML Core</h4>
+      <span>Python</span>
+      <span>TensorFlow</span>
+      <span>Scikit-learn</span>
+      <span>CNNs</span>
+    </div>
+
+    <div class="skill-box">
+      <h4>Computer Vision</h4>
+      <span>OpenCV</span>
+      <span>DenseNet</span>
+      <span>Image Processing</span>
+      <span>Augmentation</span>
+    </div>
+
+    <div class="skill-box">
+      <h4>LLM & NLP</h4>
+      <span>Prompt Engineering</span>
+      <span>LLM Pipelines</span>
+      <span>Evaluation</span>
+      <span>Scoring</span>
+    </div>
+
+    <div class="skill-box">
+      <h4>Deployment</h4>
+      <span>ONNX</span>
+      <span>TensorRT</span>
+      <span>Docker</span>
+      <span>Optimization</span>
+    </div>
+
+    <div class="skill-box">
+      <h4>Systems & Tools</h4>
+      <span>Git</span>
+      <span>SQL</span>
+      <span>C/C++</span>
+      <span>Jupyter</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- Contact -->
+<section id="contact" class="contact">
+
+  <h2>Let’s Connect</h2>
+
+  <div class="contact-bar">
+
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shreya.singh081206@gmail.com" target="_blank">
+      <i class="fas fa-envelope"></i> Email
+    </a>
+
+    <a href="https://github.com/Shreya-812" target="_blank">
+      <i class="fab fa-github"></i> GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/shreya-singh-b18083296" target="_blank">
+      <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- Popup -->
+<div id="popup" class="popup">
+
+  <div class="popup-box">
+
+    <span onclick="closeProject()">✕</span>
+
+    <div id="popup-content"></div>
+
+  </div>
+
+</div>
+
+
+<footer>
+© 2026 Shreya Singh
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
